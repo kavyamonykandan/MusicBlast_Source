@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MusicBlast is an open-air electronic music festival in Bengaluru. Watch the trailer and reserve your festival pass.">
+  <meta name="theme-color" content="#100d0d">
+  <title>MusicBlast — Open-air Music Festival</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="shell topbar">
+      <a class="logo" href="index.html" aria-label="MusicBlast home"><span class="bolt" aria-hidden="true"></span>MUSIC<span>BLAST</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#trailer">Trailer</a>
+        <a class="button button-outline" href="#register">Get a pass <span class="arrow" aria-hidden="true"></span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art"></div>
+      <div class="shell hero-content">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> OPEN-AIR ELECTRONIC MUSIC FESTIVAL</p>
+        <h1 id="hero-title">MUSIC<span>BLAST</span></h1>
+        <p class="lede">Bass, lights and late-night sets.<br>One night under the Bengaluru sky.</p>
+        <p class="hero-date"><time datetime="2027-04-17T18:00:00+05:30">17 APR 2027</time><span aria-hidden="true">/</span> BENGALURU, IN</p>
+        <div class="hero-actions">
+          <a class="button" href="#register">Get a pass <span class="arrow" aria-hidden="true"></span></a>
+          <a class="watch" href="#trailer"><span class="play-icon" aria-hidden="true"></span> Watch trailer</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="countdown" aria-labelledby="countdown-title">
+      <div class="shell countdown-inner">
+        <div>
+          <h2 class="eyebrow" id="countdown-title">COUNTDOWN TO GATES OPEN</h2>
+          <p>Saturday, 17 April · 6:00 PM IST</p>
+        </div>
+        <div class="clock" role="timer" aria-labelledby="countdown-title" aria-live="off" data-start="2027-04-17T18:00:00+05:30">
+          <div><strong data-unit="days">--</strong><span>Days</span></div>
+          <div><strong data-unit="hours">--</strong><span>Hours</span></div>
+          <div><strong data-unit="minutes">--</strong><span>Minutes</span></div>
+          <div><strong data-unit="seconds">--</strong><span>Seconds</span></div>
+        </div>
+        <p class="countdown-end" role="status" hidden>The scheduled opening time has arrived.</p>
+      </div>
+    </section>
+
+    <section class="shell trailer-section" id="trailer" aria-labelledby="trailer-title">
+      <div class="section-intro">
+        <h2 id="trailer-title">TURN IT<br><em>UP.</em></h2>
+        <p>The MusicBlast festival trailer.</p>
+      </div>
+      <div class="video-frame">
+        <video controls playsinline preload="metadata" poster="assets/trailer-poster.jpg" aria-label="MusicBlast festival trailer">
+          <source src="assets/musicblast-trailer.mp4" type="video/mp4">
+          <track kind="captions" src="assets/captions.vtt" srclang="en" label="English">
+          Your browser does not support embedded video. <a href="assets/musicblast-trailer.mp4">Download the trailer.</a>
+        </video>
+      </div>
+    </section>
+
+    <section class="registration" id="register" aria-labelledby="register-title">
+      <div class="shell registration-inner">
+        <div class="section-intro">
+          <h2 id="register-title">GET YOUR<br><em>PASS.</em></h2>
+          <p>Saturday, 17 April 2027<br>Gates open at 6:00 PM IST<br>Bengaluru, India</p>
+        </div>
+        <form id="registration-form">
+          <p class="form-note">Demo registration. Use sample details.</p>
+          <div class="form-row">
+            <label for="name">Full name<input id="name" name="name" autocomplete="name" placeholder="Alex Rao" required maxlength="80" aria-describedby="name-error"><small id="name-error"></small></label>
+            <label for="email">Email address<input id="email" name="email" type="email" autocomplete="email" placeholder="alex@example.com" required maxlength="254" aria-describedby="email-error"><small id="email-error"></small></label>
+          </div>
+          <label for="pass">Pass type<select id="pass" name="pass" required aria-describedby="pass-error">
+            <option value="">Choose a pass</option>
+            <option value="General admission">General admission</option>
+            <option value="Front stage">Front stage</option>
+          </select><small id="pass-error"></small></label>
+          <button class="button" type="submit" disabled>Register <span class="arrow" aria-hidden="true"></span></button>
+          <p class="form-status" role="alert" hidden></p>
+          <noscript><p>Enable JavaScript to use the countdown and registration.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><a class="logo" href="index.html"><span class="bolt" aria-hidden="true"></span>MUSIC<span>BLAST</span></a><span>MusicBlast · Bengaluru · 2027</span></div></footer>
+</body>
+</html>

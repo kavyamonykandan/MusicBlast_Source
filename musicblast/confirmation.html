@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d0d">
+  <title>Registration — MusicBlast</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="header"><div class="shell topbar">
+    <a class="logo" href="index.html"><span class="bolt" aria-hidden="true"></span>MUSIC<span>BLAST</span></a>
+    <nav aria-label="Main navigation"><a href="index.html#trailer">Trailer</a><a class="button button-outline" href="index.html#register">Get a pass <span class="arrow" aria-hidden="true"></span></a></nav>
+  </div></header>
+  <main class="confirmation">
+    <article class="ticket" id="ticket" aria-label="Festival registration">
+      <div id="success-content" hidden>
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> REGISTRATION CONFIRMED</p>
+        <h1 id="ticket-title">YOU’RE <em>IN.</em></h1>
+        <p>See you at MusicBlast, <strong id="guest-name"></strong>.</p>
+        <dl class="ticket-details">
+          <div><dt>Pass type</dt><dd id="guest-pass"></dd></div>
+          <div><dt>Reference</dt><dd id="guest-reference"></dd></div>
+          <div><dt>Gates open</dt><dd><time datetime="2027-04-17T18:00:00+05:30">17 April 2027 · 6:00 PM IST</time></dd></div>
+          <div><dt>City</dt><dd>Bengaluru, India</dd></div>
+        </dl>
+        <p class="form-note">This demo pass is saved in this browser tab.</p>
+        <a class="button" href="index.html">Back to MusicBlast <span class="arrow" aria-hidden="true"></span></a>
+      </div>
+      <div id="missing-content">
+        <h1>GET YOUR <em>PASS.</em></h1>
+        <p>Fill out the registration form to see your confirmation here.</p>
+        <a class="button" href="index.html#register">Go to registration <span class="arrow" aria-hidden="true"></span></a>
+      </div>
+    </article>
+  </main>
+  <footer><div class="shell footer-inner"><a class="logo" href="index.html"><span class="bolt" aria-hidden="true"></span>MUSIC<span>BLAST</span></a><span>MusicBlast · Bengaluru · 2027</span></div></footer>
+</body>
+</html>
